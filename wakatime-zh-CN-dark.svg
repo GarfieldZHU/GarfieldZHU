@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="162" viewBox="0 0 640 162" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="346" viewBox="0 0 640 346" role="img" aria-labelledby="title description">
   <title id="title">Garfield Zhu 的编程活动 · 近 7 天</title>
-  <desc id="description">过去 7 天的编程活动：0 secs。统计语言：过去 7 天没有编程活动。。条长以最大项目为基准，占比表示该项占总语言用时的比例。</desc>
+  <desc id="description">过去 7 天的编程活动：3h 11m。统计语言：Text, HTML, Java, Python, TypeScript, SCSS, SQL, Gradle, Markdown, YAML。条长以最大项目为基准，占比表示该项占总语言用时的比例。</desc>
   <defs>
     <style>
       .card { fill: #0b1220; stroke: #263449; stroke-width: 1.5; }
@@ -14,13 +14,82 @@
       .source { fill: #64748b; font: 10px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
     </style>
   </defs>
-  <rect x="1" y="1" width="638" height="160" rx="15" class="card" />
+  <rect x="1" y="1" width="638" height="344" rx="15" class="card" />
   <text x="28" y="37" class="title">Garfield Zhu 的编程活动</text>
   <line x1="477" y1="14" x2="477" y2="48" stroke="#263449" />
   <text x="612" y="23" class="period" text-anchor="end">近 7 天</text>
-  <text x="612" y="43" class="total" text-anchor="end">0 secs</text>
+  <text x="612" y="43" class="total" text-anchor="end">3h 11m</text>
   <line x1="26" y1="61" x2="614" y2="61" stroke="#263449" />
-  <text x="28" y="96" class="empty">过去 7 天没有编程活动。</text>
-  <line x1="26" y1="134" x2="614" y2="134" stroke="#263449" />
-  <text x="28" y="152" class="source">条长相对最大项目 · 数据：WakaTime · 语言颜色：GitHub Linguist · 更新于 2026-12-01（UTC+8）</text>
+  <g class="language-row">
+    <circle cx="32.0" cy="89" r="4" fill="#718096" stroke="#ffffff" stroke-opacity=".28" />
+    <text x="43.0" y="93" class="language">Text</text>
+    <text x="310.0" y="93" class="duration" text-anchor="end">1h 9m · 36.0%</text>
+    <rect x="43.0" y="102" width="266.0" height="6" rx="3" class="track" />
+    <rect x="43.0" y="102" width="266.0" height="6" rx="3" fill="#718096" />
+  </g>
+  <g class="language-row">
+    <circle cx="334.0" cy="89" r="4" fill="#e34c26" stroke="#ffffff" stroke-opacity=".28" />
+    <text x="345.0" y="93" class="language">HTML</text>
+    <text x="612.0" y="93" class="duration" text-anchor="end">49m · 25.6%</text>
+    <rect x="345.0" y="102" width="266.0" height="6" rx="3" class="track" />
+    <rect x="345.0" y="102" width="189.4" height="6" rx="3" fill="#e34c26" />
+  </g>
+  <g class="language-row">
+    <circle cx="32.0" cy="135" r="4" fill="#b07219" stroke="#ffffff" stroke-opacity=".28" />
+    <text x="43.0" y="139" class="language">Java</text>
+    <text x="310.0" y="139" class="duration" text-anchor="end">45m · 23.6%</text>
+    <rect x="43.0" y="148" width="266.0" height="6" rx="3" class="track" />
+    <rect x="43.0" y="148" width="174.5" height="6" rx="3" fill="#b07219" />
+  </g>
+  <g class="language-row">
+    <circle cx="334.0" cy="135" r="4" fill="#3572A5" stroke="#ffffff" stroke-opacity=".28" />
+    <text x="345.0" y="139" class="language">Python</text>
+    <text x="612.0" y="139" class="duration" text-anchor="end">22m · 11.3%</text>
+    <rect x="345.0" y="148" width="266.0" height="6" rx="3" class="track" />
+    <rect x="345.0" y="148" width="83.6" height="6" rx="3" fill="#3572A5" />
+  </g>
+  <g class="language-row">
+    <circle cx="32.0" cy="181" r="4" fill="#3178c6" stroke="#ffffff" stroke-opacity=".28" />
+    <text x="43.0" y="185" class="language">TypeScript</text>
+    <text x="310.0" y="185" class="duration" text-anchor="end">3m · 1.8%</text>
+    <rect x="43.0" y="194" width="266.0" height="6" rx="3" class="track" />
+    <rect x="43.0" y="194" width="13.1" height="6" rx="3" fill="#3178c6" />
+  </g>
+  <g class="language-row">
+    <circle cx="334.0" cy="181" r="4" fill="#c6538c" stroke="#ffffff" stroke-opacity=".28" />
+    <text x="345.0" y="185" class="language">SCSS</text>
+    <text x="612.0" y="185" class="duration" text-anchor="end">3m · 1.6%</text>
+    <rect x="345.0" y="194" width="266.0" height="6" rx="3" class="track" />
+    <rect x="345.0" y="194" width="11.9" height="6" rx="3" fill="#c6538c" />
+  </g>
+  <g class="language-row">
+    <circle cx="32.0" cy="227" r="4" fill="#e38c00" stroke="#ffffff" stroke-opacity=".28" />
+    <text x="43.0" y="231" class="language">SQL</text>
+    <text x="310.0" y="231" class="duration" text-anchor="end">&lt;1m · 0.0%</text>
+    <rect x="43.0" y="240" width="266.0" height="6" rx="3" class="track" />
+    <rect x="43.0" y="240" width="0.1" height="6" rx="3" fill="#e38c00" />
+  </g>
+  <g class="language-row">
+    <circle cx="334.0" cy="227" r="4" fill="#02303a" stroke="#ffffff" stroke-opacity=".28" />
+    <text x="345.0" y="231" class="language">Gradle</text>
+    <text x="612.0" y="231" class="duration" text-anchor="end">&lt;1m · 0.0%</text>
+    <rect x="345.0" y="240" width="266.0" height="6" rx="3" class="track" />
+    <rect x="345.0" y="240" width="0.0" height="6" rx="3" fill="#02303a" />
+  </g>
+  <g class="language-row">
+    <circle cx="32.0" cy="273" r="4" fill="#083fa1" stroke="#ffffff" stroke-opacity=".28" />
+    <text x="43.0" y="277" class="language">Markdown</text>
+    <text x="310.0" y="277" class="duration" text-anchor="end">&lt;1m · 0.0%</text>
+    <rect x="43.0" y="286" width="266.0" height="6" rx="3" class="track" />
+    <rect x="43.0" y="286" width="0.0" height="6" rx="3" fill="#083fa1" />
+  </g>
+  <g class="language-row">
+    <circle cx="334.0" cy="273" r="4" fill="#cb171e" stroke="#ffffff" stroke-opacity=".28" />
+    <text x="345.0" y="277" class="language">YAML</text>
+    <text x="612.0" y="277" class="duration" text-anchor="end">&lt;1m · 0.0%</text>
+    <rect x="345.0" y="286" width="266.0" height="6" rx="3" class="track" />
+    <rect x="345.0" y="286" width="0.0" height="6" rx="3" fill="#cb171e" />
+  </g>
+  <line x1="26" y1="318" x2="614" y2="318" stroke="#263449" />
+  <text x="28" y="336" class="source">条长相对最大项目 · 数据：WakaTime · 语言颜色：GitHub Linguist · 更新于 2026-12-02（UTC+8）</text>
 </svg>
