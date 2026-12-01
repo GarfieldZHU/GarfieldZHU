@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="208" viewBox="0 0 640 208" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="162" viewBox="0 0 640 162" role="img" aria-labelledby="title description">
   <title id="title">Garfield Zhu&#x27;s Coding Activities · LAST 7 DAYS</title>
-  <desc id="description">Coding activity over the last 7 days: 15m. Languages shown: Markdown, Bash, JSON, YAML. Bars are scaled against the largest listed entry; percentages show each entry&#x27;s share of total language time.</desc>
+  <desc id="description">Coding activity over the last 7 days: 0 secs. Languages shown: No coding activity over the last 7 days.. Bars are scaled against the largest listed entry; percentages show each entry&#x27;s share of total language time.</desc>
   <defs>
     <style>
       .card { fill: #0b1220; stroke: #263449; stroke-width: 1.5; }
@@ -14,40 +14,13 @@
       .source { fill: #64748b; font: 10px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
     </style>
   </defs>
-  <rect x="1" y="1" width="638" height="206" rx="15" class="card" />
+  <rect x="1" y="1" width="638" height="160" rx="15" class="card" />
   <text x="28" y="37" class="title">Garfield Zhu&#x27;s Coding Activities</text>
   <line x1="477" y1="14" x2="477" y2="48" stroke="#263449" />
   <text x="612" y="23" class="period" text-anchor="end">LAST 7 DAYS</text>
-  <text x="612" y="43" class="total" text-anchor="end">15m</text>
+  <text x="612" y="43" class="total" text-anchor="end">0 secs</text>
   <line x1="26" y1="61" x2="614" y2="61" stroke="#263449" />
-  <g class="language-row">
-    <circle cx="32.0" cy="89" r="4" fill="#083fa1" stroke="#ffffff" stroke-opacity=".28" />
-    <text x="43.0" y="93" class="language">Markdown</text>
-    <text x="310.0" y="93" class="duration" text-anchor="end">11m · 74.5%</text>
-    <rect x="43.0" y="102" width="266.0" height="6" rx="3" class="track" />
-    <rect x="43.0" y="102" width="266.0" height="6" rx="3" fill="#083fa1" />
-  </g>
-  <g class="language-row">
-    <circle cx="334.0" cy="89" r="4" fill="#89e051" stroke="#ffffff" stroke-opacity=".28" />
-    <text x="345.0" y="93" class="language">Bash</text>
-    <text x="612.0" y="93" class="duration" text-anchor="end">2m · 12.7%</text>
-    <rect x="345.0" y="102" width="266.0" height="6" rx="3" class="track" />
-    <rect x="345.0" y="102" width="45.5" height="6" rx="3" fill="#89e051" />
-  </g>
-  <g class="language-row">
-    <circle cx="32.0" cy="135" r="4" fill="#292929" stroke="#ffffff" stroke-opacity=".28" />
-    <text x="43.0" y="139" class="language">JSON</text>
-    <text x="310.0" y="139" class="duration" text-anchor="end">2m · 10.2%</text>
-    <rect x="43.0" y="148" width="266.0" height="6" rx="3" class="track" />
-    <rect x="43.0" y="148" width="36.6" height="6" rx="3" fill="#292929" />
-  </g>
-  <g class="language-row">
-    <circle cx="334.0" cy="135" r="4" fill="#cb171e" stroke="#ffffff" stroke-opacity=".28" />
-    <text x="345.0" y="139" class="language">YAML</text>
-    <text x="612.0" y="139" class="duration" text-anchor="end">&lt;1m · 2.6%</text>
-    <rect x="345.0" y="148" width="266.0" height="6" rx="3" class="track" />
-    <rect x="345.0" y="148" width="9.2" height="6" rx="3" fill="#cb171e" />
-  </g>
-  <line x1="26" y1="180" x2="614" y2="180" stroke="#263449" />
-  <text x="28" y="198" class="source">Bars relative to largest entry · Data: WakaTime · GitHub Linguist colors · Updated 2026-11-30 (UTC+8)</text>
+  <text x="28" y="96" class="empty">No coding activity over the last 7 days.</text>
+  <line x1="26" y1="134" x2="614" y2="134" stroke="#263449" />
+  <text x="28" y="152" class="source">Bars relative to largest entry · Data: WakaTime · GitHub Linguist colors · Updated 2026-12-01 (UTC+8)</text>
 </svg>
