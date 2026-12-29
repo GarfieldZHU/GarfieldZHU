@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title description">
   <title id="title">Garfield Zhu&#x27;s Coding Activities · LAST 7 DAYS</title>
-  <desc id="description">Coding activity over the last 7 days: 2h 50m. Languages shown: TypeScript, Markdown, Java, Rust, JavaScript, JSON, HTML, YAML. Bars are scaled against the largest listed entry; percentages show each entry&#x27;s share of total language time.</desc>
+  <desc id="description">Coding activity over the last 7 days: 4h 49m. Languages shown: Markdown, TypeScript, Java, Rust, JavaScript, JSON, HTML, YAML. Bars are scaled against the largest listed entry; percentages show each entry&#x27;s share of total language time.</desc>
   <defs>
     <style>
       .card { fill: #ffffff; stroke: #d8e1ec; stroke-width: 1.5; }
@@ -18,64 +18,64 @@
   <text x="28" y="37" class="title">Garfield Zhu&#x27;s Coding Activities</text>
   <line x1="477" y1="14" x2="477" y2="48" stroke="#d8e1ec" />
   <text x="612" y="23" class="period" text-anchor="end">LAST 7 DAYS</text>
-  <text x="612" y="43" class="total" text-anchor="end">2h 50m</text>
+  <text x="612" y="43" class="total" text-anchor="end">4h 49m</text>
   <line x1="26" y1="61" x2="614" y2="61" stroke="#d8e1ec" />
   <g class="language-row">
-    <circle cx="32.0" cy="89" r="4" fill="#3178c6" stroke="#0f172a" stroke-opacity=".14" />
-    <text x="43.0" y="93" class="language">TypeScript</text>
-    <text x="310.0" y="93" class="duration" text-anchor="end">1h 26m · 50.6%</text>
+    <circle cx="32.0" cy="89" r="4" fill="#083fa1" stroke="#0f172a" stroke-opacity=".14" />
+    <text x="43.0" y="93" class="language">Markdown</text>
+    <text x="310.0" y="93" class="duration" text-anchor="end">2h 2m · 42.4%</text>
     <rect x="43.0" y="102" width="266.0" height="6" rx="3" class="track" />
-    <rect x="43.0" y="102" width="266.0" height="6" rx="3" fill="#3178c6" />
+    <rect x="43.0" y="102" width="266.0" height="6" rx="3" fill="#083fa1" />
   </g>
   <g class="language-row">
-    <circle cx="334.0" cy="89" r="4" fill="#083fa1" stroke="#0f172a" stroke-opacity=".14" />
-    <text x="345.0" y="93" class="language">Markdown</text>
-    <text x="612.0" y="93" class="duration" text-anchor="end">33m · 19.1%</text>
+    <circle cx="334.0" cy="89" r="4" fill="#3178c6" stroke="#0f172a" stroke-opacity=".14" />
+    <text x="345.0" y="93" class="language">TypeScript</text>
+    <text x="612.0" y="93" class="duration" text-anchor="end">2h · 41.6%</text>
     <rect x="345.0" y="102" width="266.0" height="6" rx="3" class="track" />
-    <rect x="345.0" y="102" width="100.5" height="6" rx="3" fill="#083fa1" />
+    <rect x="345.0" y="102" width="261.2" height="6" rx="3" fill="#3178c6" />
   </g>
   <g class="language-row">
     <circle cx="32.0" cy="135" r="4" fill="#b07219" stroke="#0f172a" stroke-opacity=".14" />
     <text x="43.0" y="139" class="language">Java</text>
-    <text x="310.0" y="139" class="duration" text-anchor="end">28m · 16.3%</text>
+    <text x="310.0" y="139" class="duration" text-anchor="end">28m · 9.6%</text>
     <rect x="43.0" y="148" width="266.0" height="6" rx="3" class="track" />
-    <rect x="43.0" y="148" width="85.4" height="6" rx="3" fill="#b07219" />
+    <rect x="43.0" y="148" width="60.0" height="6" rx="3" fill="#b07219" />
   </g>
   <g class="language-row">
     <circle cx="334.0" cy="135" r="4" fill="#dea584" stroke="#0f172a" stroke-opacity=".14" />
     <text x="345.0" y="139" class="language">Rust</text>
-    <text x="612.0" y="139" class="duration" text-anchor="end">18m · 10.5%</text>
+    <text x="612.0" y="139" class="duration" text-anchor="end">13m · 4.4%</text>
     <rect x="345.0" y="148" width="266.0" height="6" rx="3" class="track" />
-    <rect x="345.0" y="148" width="55.0" height="6" rx="3" fill="#dea584" />
+    <rect x="345.0" y="148" width="27.3" height="6" rx="3" fill="#dea584" />
   </g>
   <g class="language-row">
     <circle cx="32.0" cy="181" r="4" fill="#f1e05a" stroke="#0f172a" stroke-opacity=".14" />
     <text x="43.0" y="185" class="language">JavaScript</text>
-    <text x="310.0" y="185" class="duration" text-anchor="end">4m · 2.6%</text>
+    <text x="310.0" y="185" class="duration" text-anchor="end">4m · 1.5%</text>
     <rect x="43.0" y="194" width="266.0" height="6" rx="3" class="track" />
-    <rect x="43.0" y="194" width="13.6" height="6" rx="3" fill="#f1e05a" />
+    <rect x="43.0" y="194" width="9.6" height="6" rx="3" fill="#f1e05a" />
   </g>
   <g class="language-row">
     <circle cx="334.0" cy="181" r="4" fill="#292929" stroke="#0f172a" stroke-opacity=".14" />
     <text x="345.0" y="185" class="language">JSON</text>
-    <text x="612.0" y="185" class="duration" text-anchor="end">1m · 0.5%</text>
+    <text x="612.0" y="185" class="duration" text-anchor="end">1m · 0.3%</text>
     <rect x="345.0" y="194" width="266.0" height="6" rx="3" class="track" />
-    <rect x="345.0" y="194" width="2.6" height="6" rx="3" fill="#292929" />
+    <rect x="345.0" y="194" width="1.8" height="6" rx="3" fill="#292929" />
   </g>
   <g class="language-row">
     <circle cx="32.0" cy="227" r="4" fill="#e34c26" stroke="#0f172a" stroke-opacity=".14" />
     <text x="43.0" y="231" class="language">HTML</text>
-    <text x="310.0" y="231" class="duration" text-anchor="end">1m · 0.3%</text>
+    <text x="310.0" y="231" class="duration" text-anchor="end">1m · 0.2%</text>
     <rect x="43.0" y="240" width="266.0" height="6" rx="3" class="track" />
-    <rect x="43.0" y="240" width="1.7" height="6" rx="3" fill="#e34c26" />
+    <rect x="43.0" y="240" width="1.2" height="6" rx="3" fill="#e34c26" />
   </g>
   <g class="language-row">
     <circle cx="334.0" cy="227" r="4" fill="#cb171e" stroke="#0f172a" stroke-opacity=".14" />
     <text x="345.0" y="231" class="language">YAML</text>
     <text x="612.0" y="231" class="duration" text-anchor="end">&lt;1m · 0.1%</text>
     <rect x="345.0" y="240" width="266.0" height="6" rx="3" class="track" />
-    <rect x="345.0" y="240" width="0.5" height="6" rx="3" fill="#cb171e" />
+    <rect x="345.0" y="240" width="0.4" height="6" rx="3" fill="#cb171e" />
   </g>
   <line x1="26" y1="272" x2="614" y2="272" stroke="#d8e1ec" />
-  <text x="28" y="290" class="source">Bars relative to largest entry · Data: WakaTime · GitHub Linguist colors · Updated 2026-12-28 (UTC+8)</text>
+  <text x="28" y="290" class="source">Bars relative to largest entry · Data: WakaTime · GitHub Linguist colors · Updated 2026-12-29 (UTC+8)</text>
 </svg>
